@@ -2,11 +2,10 @@
 
  SFP ethernet board for the UD3 TC driver
 
-## Discord Server
+## Support
 
-If you get stuck, there is an active discord server discussing UD3, Fibernet and all related issues
-
-https://discord.com/channels/1223565148409696346
+Join the UD3 community Discord server for support and collaboration.
+[Discord](https://discord.gg/ZKQQA6aHqx)
 
 ## Programming
 
